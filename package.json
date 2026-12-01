@@ -1,0 +1,25 @@
+{
+  "name": "scrabbot",
+  "version": "1.0.0",
+  "description": "scrabBot",
+  "main": "bot.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mila-Koi/scrabBot.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Mila-Koi/scrabBot"
+  },
+  "homepage": "https://github.com/Mila-Koi/scrabBot#readme",
+  "keywords": [],
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10"
+  }
+}
